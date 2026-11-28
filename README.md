@@ -18,6 +18,7 @@ Relative paths resolve from the file that calls wisp, not from wisp's own locati
 
 - **`require("@cldmv/wisp")` returns the module object** — the CommonJS entry now gives back `{ default, wisp, wispSync }`, the same exports as `import`, instead of the `wisp` function. Change `require(x)(…)` to `require(x).wisp(…)` or `const { wisp } = require(x)`; `.wisp`, `.wispSync`, `.default` and destructuring keep working, and ESM `import` is unchanged ([#86](https://github.com/CLDMV/wisp/pull/86)).
 - **Tests also run against the build** — `npm test` now includes `test:dist`, which builds the package and runs the suite against `dist/` ([#74](https://github.com/CLDMV/wisp/pull/74)).
+- **`dist/` is built one file per module** — the tsup bundle is replaced by a per-file esbuild build that mirrors `src/`; the `require()` and `import` shapes are unchanged ([#91](https://github.com/CLDMV/wisp/pull/91)).
 - [View full v2.0.0 Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.0.md)
 
 ### Recent Releases
