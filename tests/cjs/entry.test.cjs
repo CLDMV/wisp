@@ -41,6 +41,9 @@ test("require() returns the module object, matching import", async () => {
 	assert.equal(typeof cjs.wisp, "function");
 	assert.equal(typeof cjs.wispSync, "function");
 	assert.deepEqual(Object.keys(cjs).sort(), ["__esModule", "default", "wisp", "wispSync"]);
+	// Two distinct values: the shim must hand back the module object untouched, not decorate one export.
+	assert.ok(!Object.hasOwn(cjs.wisp, "wisp"), "wisp must not gain a .wisp property");
+	assert.ok(!Object.hasOwn(cjs.wisp, "default"), "wisp must not gain a .default property");
 });
 
 test("require() fails with a clear message where Node.js has no require(esm)", () => {
