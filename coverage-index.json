@@ -1,0 +1,111 @@
+{
+	"version": 1,
+	"commit": "09f8bbe5864314178c043f143c74f6e9c5d668d3",
+	"files": {
+		"src/index.cjs": {
+			"(anonymous_0)": [
+				"tests/cjs-entry.test.vitest.mjs"
+			],
+			"(anonymous_1)": [
+				"tests/cjs-entry.test.vitest.mjs"
+			]
+		},
+		"src/index.mjs": {},
+		"src/lib/resolve-from-caller.mjs": {
+			"(anonymous_0)": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/resolve-from-caller.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"getStack": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/resolve-from-caller.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/resolve-from-caller.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"findPackageRoot": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/import-strategies.test.vitest.mjs",
+				"tests/resolve-from-caller.test.vitest.mjs",
+				"tests/resolve.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"pickPrimaryBaseFile": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/resolve-from-caller.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"pickFallbackBaseFile": [
+				"tests/resolve-from-caller.test.vitest.mjs"
+			],
+			"resolveWith": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/resolve-from-caller.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"resolvePathFromCaller": [
+				"tests/resolve-from-caller.test.vitest.mjs"
+			],
+			"(anonymous_8)": [
+				"tests/resolve-from-caller.test.vitest.mjs"
+			],
+			"(anonymous_9)": [
+				"tests/resolve-from-caller.test.vitest.mjs"
+			],
+			"(anonymous_10)": [
+				"tests/resolve-from-caller.test.vitest.mjs"
+			],
+			"resolveUrlFromCaller": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/resolve-from-caller.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"(anonymous_12)": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/resolve-from-caller.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"(anonymous_13)": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/resolve-from-caller.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"(anonymous_14)": [
+				"tests/resolve-from-caller.test.vitest.mjs"
+			]
+		},
+		"src/wisp.mjs": {
+			"deepClone": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/import-strategies.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"moduleValue": [
+				"tests/import-strategies.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"runValidate": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/import-strategies.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"wisp": [
+				"tests/import-strategies.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/import-strategies.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			],
+			"wispSync": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/import-strategies.test.vitest.mjs",
+				"tests/wisp.test.vitest.mjs"
+			]
+		}
+	}
+}
