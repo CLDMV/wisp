@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/wisp
- *	@Filename: /tests/cjs/entry.test.cjs
+ *	@Filename: tests/cjs/entry.test.cjs
  *	@Date: 2026-10-03T10:24:25-07:00 (1791048265)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-01T16:21:39-08:00 (1793578899)
+ *	@Last modified time: 2026-11-28T09:53:28-08:00 (1795888408)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -28,16 +28,19 @@ const path = require("node:path");
 
 const repoRoot = path.resolve(__dirname, "..", "..");
 
-test("require() returns the same wisp object as import", async () => {
+test("require() returns the module object, matching import", async () => {
 	const cjs = require("../../dist/index.cjs");
 	const esm = await import("../../dist/index.mjs");
 
-	assert.equal(cjs, esm.default);
+	assert.equal(typeof cjs, "object");
+	assert.notEqual(cjs, esm.default);
 	assert.equal(cjs.default, esm.default);
+	assert.equal(cjs.wisp, cjs.default);
 	assert.equal(cjs.wisp, esm.wisp);
 	assert.equal(cjs.wispSync, esm.wispSync);
 	assert.equal(typeof cjs.wisp, "function");
 	assert.equal(typeof cjs.wispSync, "function");
+	assert.deepEqual(Object.keys(cjs).sort(), ["__esModule", "default", "wisp", "wispSync"]);
 });
 
 test("require() fails with a clear message where Node.js has no require(esm)", () => {

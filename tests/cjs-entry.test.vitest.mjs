@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/wisp
- *	@Filename: /tests/cjs-entry.test.vitest.mjs
+ *	@Filename: tests/cjs-entry.test.vitest.mjs
  *	@Date: 2026-10-03T19:27:00-07:00 (1791080820)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-01T16:21:39-08:00 (1793578899)
+ *	@Last modified time: 2026-11-28T09:53:28-08:00 (1795888408)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -29,7 +29,7 @@
  * The caller-resolution tests check that a relative path passed through the CJS entry still
  * resolves against the calling file and not against src/: once in-process, and once from a
  * fixture that loads the package by name under `--conditions=wisp-dev` in its own Node process.
- * tests/bundle/caller-resolution.test.mjs runs the same fixture against the built dist/index.cjs.
+ * tests/built/caller-resolution.test.mjs runs the same fixture against the built dist/index.cjs.
  */
 
 import { describe, it, expect, afterEach } from "vitest";
@@ -48,12 +48,17 @@ afterEach(() => {
 });
 
 describe("src/index.cjs", () => {
-	it("re-exports the ESM entry's functions", () => {
+	it("returns the module object with the ESM entry's functions", () => {
 		const cjs = require("../src/index.cjs");
-		expect(cjs).toBe(esm.default);
+		expect(typeof cjs).toBe("object");
+		expect(cjs).not.toBe(esm.default);
 		expect(cjs.default).toBe(esm.default);
+		expect(cjs.wisp).toBe(cjs.default);
 		expect(cjs.wisp).toBe(esm.wisp);
 		expect(cjs.wispSync).toBe(esm.wispSync);
+		expect(typeof cjs.wisp).toBe("function");
+		expect(typeof cjs.wispSync).toBe("function");
+		expect(Object.keys(cjs).sort()).toEqual(["__esModule", "default", "wisp", "wispSync"]);
 	});
 
 	it("throws ERR_REQUIRE_ESM with guidance when require(esm) is unavailable", () => {
@@ -75,7 +80,7 @@ describe("src/index.cjs", () => {
 	});
 });
 
-describe("caller resolution through src/index.cjs", () => {
+describe("caller resolution through the src/ entries", () => {
 	it("resolves relative paths against the calling file in-process", () => {
 		const cjs = require("../src/index.cjs");
 		expect(cjs.wispSync("./fixtures/sample.json")).toEqual({ foo: "bar", nested: { ok: true } });
@@ -94,6 +99,25 @@ describe("caller resolution through src/index.cjs", () => {
 		expect(res.status, res.stderr).toBe(0);
 		expect(JSON.parse(res.stdout)).toEqual({
 			entry: "src/index.cjs",
+			sync: { resolvedFrom: "tests/fixtures/entry-caller" },
+			up: { ok: true },
+			async: { resolvedFrom: "tests/fixtures/entry-caller" },
+			sameObject: true
+		});
+	});
+
+	it("resolves relative paths against an ESM caller importing the package under wisp-dev", () => {
+		const res = spawnSync(
+			process.execPath,
+			["--conditions=wisp-dev", path.join(repoRoot, "tests", "fixtures", "entry-caller", "esm-caller.mjs")],
+			{
+				cwd: repoRoot,
+				encoding: "utf8"
+			}
+		);
+		expect(res.status, res.stderr).toBe(0);
+		expect(JSON.parse(res.stdout)).toEqual({
+			entry: "src/index.mjs",
 			sync: { resolvedFrom: "tests/fixtures/entry-caller" },
 			up: { ok: true },
 			async: { resolvedFrom: "tests/fixtures/entry-caller" },
