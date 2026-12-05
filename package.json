@@ -1,6 +1,6 @@
 {
 	"name": "@cldmv/wisp",
-	"version": "2.0.0",
+	"version": "2.0.1",
 	"description": "Version-agnostic JSON importing for Node.js with fallback handling and caller path resolution.",
 	"type": "module",
 	"main": "./dist/index.cjs",
@@ -85,22 +85,22 @@
 	"devDependencies": {
 		"@cldmv/configs": "^1.5.0",
 		"@cldmv/eslint-plugin-jsonv": "^1.0.17",
-		"@cldmv/fix-headers": "^2.6.1",
+		"@cldmv/fix-headers": "^2.6.3",
 		"@cldmv/jsonv": "^1.2.4",
 		"@cldmv/prettier-plugin-jsonv": "^1.2.4",
-		"@cldmv/vitest-runner": "^1.11.4",
+		"@cldmv/vitest-runner": "^1.11.6",
 		"@eslint/css": "^2.0.1",
 		"@eslint/js": "^10.0.1",
 		"@eslint/json": "^2.1.1",
 		"@eslint/markdown": "^8.0.3",
 		"@types/node": "^26.6.6",
-		"@vitest/coverage-v8": "^5.0.5",
+		"@vitest/coverage-v8": "^5.1.2",
 		"esbuild": "^0.28.2",
 		"eslint": "^10.14.0",
 		"globals": "^17.14.0",
 		"prettier": "^3.9.10",
 		"typescript": "^6.0.3",
-		"vitest": "^5.0.5"
+		"vitest": "^5.1.2"
 	},
 	"overrides": {
 		"katex": ">=0.19.1 <1.0.0",
