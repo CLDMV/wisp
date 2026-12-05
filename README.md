@@ -14,19 +14,18 @@ Relative paths resolve from the file that calls wisp, not from wisp's own locati
 
 ## ✨ What's New
 
-### Latest: v2.0.0 (November 2026)
+### Latest: v2.0.1 (December 2026)
 
-- **`require("@cldmv/wisp")` returns the module object** — the CommonJS entry now gives back `{ default, wisp, wispSync }`, the same exports as `import`, instead of the `wisp` function. Change `require(x)(…)` to `require(x).wisp(…)` or `const { wisp } = require(x)`; `.wisp`, `.wispSync`, `.default` and destructuring keep working, and ESM `import` is unchanged ([#86](https://github.com/CLDMV/wisp/pull/86)).
-- **Tests also run against the build** — `npm test` now includes `test:dist`, which builds the package and runs the suite against `dist/` ([#74](https://github.com/CLDMV/wisp/pull/74)).
-- **`dist/` is built one file per module** — the tsup bundle is replaced by a per-file esbuild build that mirrors `src/`; the `require()` and `import` shapes are unchanged ([#91](https://github.com/CLDMV/wisp/pull/91)).
-- [View full v2.0.0 Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.0.md)
+- **CommonJS shim synced with the package-layout template** — `src/index.cjs` now follows the shared shim, and a new test pins that `require("@cldmv/wisp")` still returns the module object `{ default, wisp, wispSync }` without decorating `wisp`. No behaviour change for consumers ([#93](https://github.com/CLDMV/wisp/pull/93)).
+- **Development tooling bumps** — `@cldmv/fix-headers` 2.6.3, `@cldmv/vitest-runner` 1.11.6 and `vitest` 5.1.2, with restamped file headers ([#95](https://github.com/CLDMV/wisp/pull/95)).
+- [View full v2.0.1 Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.1.md)
 
 ### Recent Releases
 
+- **v2.0.0** (November 2026) — `require("@cldmv/wisp")` returns the module object `{ default, wisp, wispSync }` instead of the `wisp` function, and `dist/` is built one file per module ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.0.md))
 - **v1.0.9** (November 2026) — CommonJS entry renamed to `src/index.cjs` in source, caller-resolution tests through it, and the Node.js 22.22 development floor in `devEngines`; no change for consumers ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v1/v1.0.9.md))
 - **v1.0.8** (October 2026) — Development-dependency patch (`@types/node` 26.6.4); no runtime change ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v1/v1.0.8.md))
 - **v1.0.7** (October 2026) — `require()` works inside esbuild and webpack bundles and fails clearly on older Node.js; a failed `validate` throws instead of loading the `fallback`; the package is now built into `dist/` and relicensed under Apache-2.0 ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v1/v1.0.7.md))
-- **v1.0.6** (October 2026) — Uniform file headers via `@cldmv/fix-headers`, a CI fix and a development-dependency security update; no runtime change ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v1/v1.0.6.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/wisp/tree/master/docs/changelog/) folder.**
 
