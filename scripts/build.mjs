@@ -2,12 +2,12 @@
  *
  *	@Project: @cldmv/wisp
  *	@Filename: scripts/build.mjs
- *	@Date: 2026-11-28T00:00:00-08:00 (1796198400)
+ *	@Date: 2026-11-28T00:00:00-08:00 (1795852800)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-28T00:00:00-08:00 (1796198400)
+ *	@Last modified time: 2026-12-04T20:34:27-08:00 (1796445267)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
