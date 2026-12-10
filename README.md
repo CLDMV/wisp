@@ -16,7 +16,7 @@ Relative paths resolve from the file that calls wisp, not from wisp's own locati
 
 ### Latest: v2.0.2 (December 2026)
 
-- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 1.11.7, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#97](https://github.com/CLDMV/wisp/pull/97), [#99](https://github.com/CLDMV/wisp/pull/99), [#100](https://github.com/CLDMV/wisp/pull/100)). The published package is unchanged.
+- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.0.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#97](https://github.com/CLDMV/wisp/pull/97), [#99](https://github.com/CLDMV/wisp/pull/99), [#100](https://github.com/CLDMV/wisp/pull/100), [#102](https://github.com/CLDMV/wisp/pull/102)). The published package is unchanged.
 - [View full v2.0.2 Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.2.md)
 
 ### Recent Releases
