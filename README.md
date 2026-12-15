@@ -14,17 +14,17 @@ Relative paths resolve from the file that calls wisp, not from wisp's own locati
 
 ## ✨ What's New
 
-### Latest: v2.0.2 (December 2026)
+### Latest: v2.0.3 (December 2026)
 
-- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.0.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#97](https://github.com/CLDMV/wisp/pull/97), [#99](https://github.com/CLDMV/wisp/pull/99), [#100](https://github.com/CLDMV/wisp/pull/100), [#102](https://github.com/CLDMV/wisp/pull/102)). The published package is unchanged.
-- [View full v2.0.2 Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.2.md)
+- **Dev tooling bump, no runtime change** — `@cldmv/vitest-runner` 2.2.1, `@cldmv/configs` 1.7.1 and `@eslint/markdown` 9.0.0 ([#104](https://github.com/CLDMV/wisp/pull/104), [#105](https://github.com/CLDMV/wisp/pull/105), [#107](https://github.com/CLDMV/wisp/pull/107)). 2.2.1 makes `flatted` a dependency of the runner, so coverage no longer depends on another package hoisting it. The published package is unchanged.
+- [View full v2.0.3 Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.3.md)
 
 ### Recent Releases
 
+- **v2.0.2** (December 2026) — Dev tooling bump (`@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0, `@cldmv/vitest-runner` 2.0.2) plus the `mark-implemented-dev` workflow and a `cla.yml` sync; no runtime change ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.2.md))
 - **v2.0.1** (December 2026) — CommonJS shim synced with the package-layout template and the dev tooling bumped; no behaviour change ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.1.md))
 - **v2.0.0** (November 2026) — `require("@cldmv/wisp")` returns the module object `{ default, wisp, wispSync }` instead of the `wisp` function, and `dist/` is built one file per module ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.0.md))
 - **v1.0.9** (November 2026) — CommonJS entry renamed to `src/index.cjs` in source, caller-resolution tests through it, and the Node.js 22.22 development floor in `devEngines`; no change for consumers ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v1/v1.0.9.md))
-- **v1.0.8** (October 2026) — Development-dependency patch (`@types/node` 26.6.4); no runtime change ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v1/v1.0.8.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/wisp/tree/master/docs/changelog/) folder.**
 
