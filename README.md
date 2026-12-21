@@ -14,17 +14,17 @@ Relative paths resolve from the file that calls wisp, not from wisp's own locati
 
 ## ✨ What's New
 
-### Latest: v2.0.4 (December 2026)
+### Latest: v2.0.5 (December 2026)
 
-- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which passes a `--config` through to the coverage merge ([#109](https://github.com/CLDMV/wisp/pull/109)). Dev dependency only; no runtime code changed.
-- [View full v2.0.4 Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.4.md)
+- **Dev tooling only** — `@cldmv/fix-headers` 2.8.0, `@cldmv/configs` 1.8.0 and `@cldmv/vitest-runner` 2.2.4 ([#112](https://github.com/CLDMV/wisp/pull/112), [#114](https://github.com/CLDMV/wisp/pull/114), [#115](https://github.com/CLDMV/wisp/pull/115), [#116](https://github.com/CLDMV/wisp/pull/116), [#117](https://github.com/CLDMV/wisp/pull/117)). The pre-commit hook also installs from a git worktree. No runtime code changed.
+- [View full v2.0.5 Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.5.md)
 
 ### Recent Releases
 
+- **v2.0.4** (December 2026) — `@cldmv/vitest-runner` 2.2.2 (dev dependency only); no runtime change ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.4.md))
 - **v2.0.3** (December 2026) — `@cldmv/vitest-runner` 2.2.1 and `@cldmv/configs` 1.7.1 (dev dependencies only); no runtime change ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.3.md))
 - **v2.0.2** (December 2026) — Dev tooling bump (`@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0, `@cldmv/vitest-runner` 2.0.2) plus the `mark-implemented-dev` workflow and a `cla.yml` sync; no runtime change ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.2.md))
 - **v2.0.1** (December 2026) — CommonJS shim synced with the package-layout template and the dev tooling bumped; no behaviour change ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.1.md))
-- **v2.0.0** (November 2026) — `require("@cldmv/wisp")` returns the module object `{ default, wisp, wispSync }` instead of the `wisp` function, and `dist/` is built one file per module ([Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.0.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/wisp/tree/master/docs/changelog/) folder.**
 
