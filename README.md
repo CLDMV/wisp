@@ -16,7 +16,7 @@ Relative paths resolve from the file that calls wisp, not from wisp's own locati
 
 ### Latest: v2.0.5 (December 2026)
 
-- **Dev tooling only** — `@cldmv/fix-headers` 2.8.0, `@cldmv/configs` 1.8.0 and `@cldmv/vitest-runner` 2.2.4 ([#112](https://github.com/CLDMV/wisp/pull/112), [#114](https://github.com/CLDMV/wisp/pull/114), [#115](https://github.com/CLDMV/wisp/pull/115), [#116](https://github.com/CLDMV/wisp/pull/116), [#117](https://github.com/CLDMV/wisp/pull/117)). The pre-commit hook also installs from a git worktree. No runtime code changed.
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#112](https://github.com/CLDMV/wisp/pull/112), [#114](https://github.com/CLDMV/wisp/pull/114), [#115](https://github.com/CLDMV/wisp/pull/115), [#116](https://github.com/CLDMV/wisp/pull/116), [#117](https://github.com/CLDMV/wisp/pull/117), [#119](https://github.com/CLDMV/wisp/pull/119)). The pre-commit hook also installs from a git worktree. No runtime code changed.
 - [View full v2.0.5 Changelog](https://github.com/CLDMV/wisp/blob/master/docs/changelog/v2/v2.0.5.md)
 
 ### Recent Releases
